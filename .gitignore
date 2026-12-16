@@ -1,0 +1,14 @@
+
+# Build artifacts
+build/
+build-*/
+*.app/
+*.dmg
+*.zip
+*.log
+.DS_Store
+.env
+.env.local
+CMakeCache.txt
+CMakeFiles/
+.ninja_*
